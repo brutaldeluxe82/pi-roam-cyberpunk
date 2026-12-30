@@ -1,0 +1,210 @@
+/*
+ * The cyberpunk theme: neon ink on midnight glass. Activated while the backdrop's page hold puts `data-cyberpunk` on
+ * <html>. The higher-specificity selector outranks the brand's light and dark token blocks (`:root[data-color-scheme]`)
+ * whatever the person's Theme preference is.
+ */
+
+:root[data-cyberpunk][data-cyberpunk] {
+	color-scheme: dark;
+	background: #04060f;
+	background-image: none;
+
+	/* Typography: the terminal's monospace everywhere. */
+	--semantic-font-family-ui: var(--primitive-font-family-mono);
+
+	/* Glass panels over the living city. */
+	--semantic-color-background-canvas: rgba(4, 8, 20, 0.68);
+	--semantic-color-background-surface: rgba(8, 12, 30, 0.87);
+	--semantic-color-background-backdrop: rgba(2, 4, 12, 0.8);
+	--semantic-color-background-scrim: rgba(2, 4, 12, 0.72);
+	--semantic-color-background-scrim-hover: rgba(2, 4, 12, 0.3);
+	--semantic-color-background-media: #03050c;
+	--semantic-color-background-activity: rgba(34, 240, 255, 0.06);
+	--semantic-color-background-skeleton: rgba(34, 60, 110, 0.45);
+	--semantic-color-background-fill-ghost: transparent;
+	--semantic-color-background-fill-ghost-hover: rgba(34, 240, 255, 0.1);
+	--semantic-color-background-fill-ghost-active: rgba(34, 240, 255, 0.18);
+	--semantic-color-background-fill-ghost-neutral-hover: rgba(34, 240, 255, 0.1);
+	--semantic-color-background-fill-ghost-neutral-active: rgba(34, 240, 255, 0.18);
+	--semantic-color-background-fill-ghost-information-hover: rgba(34, 240, 255, 0.1);
+	--semantic-color-background-fill-ghost-information-active: rgba(34, 240, 255, 0.18);
+	--semantic-color-background-fill-ghost-positive-hover: rgba(77, 255, 176, 0.1);
+	--semantic-color-background-fill-ghost-positive-active: rgba(77, 255, 176, 0.18);
+	--semantic-color-background-fill-ghost-negative-hover: rgba(255, 95, 128, 0.1);
+	--semantic-color-background-fill-ghost-negative-active: rgba(255, 95, 128, 0.18);
+	--semantic-color-background-fill-ghost-warning-hover: rgba(255, 194, 71, 0.1);
+	--semantic-color-background-fill-ghost-warning-active: rgba(255, 194, 71, 0.18);
+	--semantic-color-background-fill-secondary: rgba(12, 20, 44, 0.9);
+	--semantic-color-background-fill-secondary-hover: rgba(18, 30, 62, 0.95);
+	--semantic-color-background-fill-secondary-active: rgba(24, 40, 82, 0.97);
+	--semantic-color-background-fill-secondary-information: rgba(6, 78, 104, 0.6);
+	--semantic-color-background-fill-secondary-information-hover: rgba(8, 100, 132, 0.7);
+	--semantic-color-background-fill-secondary-information-active: rgba(10, 120, 156, 0.8);
+	--semantic-color-background-fill-secondary-positive: rgba(8, 82, 58, 0.6);
+	--semantic-color-background-fill-secondary-positive-hover: rgba(10, 104, 74, 0.7);
+	--semantic-color-background-fill-secondary-positive-active: rgba(12, 126, 90, 0.8);
+	--semantic-color-background-fill-secondary-negative: rgba(104, 18, 44, 0.62);
+	--semantic-color-background-fill-secondary-negative-hover: rgba(130, 24, 56, 0.72);
+	--semantic-color-background-fill-secondary-negative-active: rgba(156, 30, 68, 0.82);
+	--semantic-color-background-fill-secondary-warning: rgba(104, 68, 4, 0.62);
+	--semantic-color-background-fill-secondary-warning-hover: rgba(130, 86, 6, 0.72);
+	--semantic-color-background-fill-secondary-warning-active: rgba(156, 104, 8, 0.82);
+	--semantic-color-background-fill-primary: #ff2bd6;
+	--semantic-color-background-fill-primary-hover: #ff57df;
+	--semantic-color-background-fill-primary-active: #d414ad;
+	--semantic-color-background-fill-primary-information: #14d4f0;
+	--semantic-color-background-fill-primary-information-hover: #45e2f7;
+	--semantic-color-background-fill-primary-information-active: #0bb0c8;
+	--semantic-color-background-fill-primary-negative: #e63a58;
+	--semantic-color-background-fill-primary-negative-hover: #f25a73;
+	--semantic-color-background-fill-primary-negative-active: #b32a44;
+	--semantic-color-background-fill-primary-positive: #1fb87e;
+	--semantic-color-background-fill-primary-positive-hover: #34d197;
+	--semantic-color-background-fill-primary-positive-active: #168f62;
+	--semantic-color-background-fill-primary-warning: #d68f00;
+	--semantic-color-background-fill-primary-warning-hover: #f0a61a;
+	--semantic-color-background-fill-primary-warning-active: #a86f00;
+	--semantic-color-background-fill-primary-neutral: rgba(38, 54, 94, 0.9);
+	--semantic-color-background-fill-primary-neutral-hover: rgba(48, 68, 116, 0.94);
+	--semantic-color-background-fill-primary-neutral-active: rgba(58, 82, 138, 0.96);
+	--semantic-color-background-fill-inverse: #c9f6ff;
+	--semantic-color-background-fill-inverse-hover: #e4fbff;
+	--semantic-color-background-fill-inverse-active: #9fe6f5;
+	--semantic-color-background-fill-selected: #14c8e0;
+	--semantic-color-background-fill-selected-hover: #3adcf0;
+	--semantic-color-background-fill-selected-active: #0ea6ba;
+	--semantic-color-background-checkbox: transparent;
+	--semantic-color-background-checkbox-hover: rgba(34, 240, 255, 0.1);
+	--semantic-color-background-checkbox-active: rgba(34, 240, 255, 0.18);
+	--semantic-color-background-checkbox-selected: #14c8e0;
+	--semantic-color-background-radio: transparent;
+	--semantic-color-background-radio-hover: rgba(34, 240, 255, 0.1);
+	--semantic-color-background-radio-active: rgba(34, 240, 255, 0.18);
+	--semantic-color-background-radio-selected: #14c8e0;
+	--semantic-color-background-radio-selected-hover: #3adcf0;
+	--semantic-color-background-radio-selected-active: #0ea6ba;
+	--semantic-color-background-switch: rgba(90, 120, 170, 0.55);
+	--semantic-color-background-switch-selected: #14c8e0;
+	--semantic-color-background-switch-knob: #04060f;
+	--semantic-color-background-slider-track: rgba(30, 46, 84, 0.9);
+	--semantic-color-background-slider-track-hover: rgba(40, 60, 104, 0.92);
+	--semantic-color-background-slider-track-active: rgba(50, 74, 124, 0.94);
+
+	/* Cyan and magenta hairlines. */
+	--semantic-color-border-edge: rgba(255, 60, 200, 0.3);
+	--semantic-color-border-primary: rgba(60, 220, 245, 0.55);
+	--semantic-color-border-secondary: rgba(52, 160, 200, 0.28);
+	--semantic-color-border-information: #35efff;
+	--semantic-color-border-positive: #4dffb0;
+	--semantic-color-border-negative: #ff5f80;
+	--semantic-color-border-warning: #ffc247;
+
+	/* Focus. */
+	--semantic-color-focus-ring: #35efff;
+	--semantic-color-focus-halo: rgba(53, 239, 255, 0.42);
+	--semantic-color-focus-ring-positive: #4dffb0;
+	--semantic-color-focus-ring-negative: #ff5f80;
+	--semantic-color-focus-halo-negative: rgba(255, 95, 128, 0.42);
+	--semantic-color-focus-ring-warning: #ffc247;
+
+	/* Phosphor text. */
+	--semantic-color-text-primary: #e8fbff;
+	--semantic-color-text-secondary: #9db6d6;
+	--semantic-color-text-link: #35efff;
+	--semantic-color-text-information: #35efff;
+	--semantic-color-text-positive: #4dffb0;
+	--semantic-color-text-negative: #ff5f80;
+	--semantic-color-text-warning: #ffc247;
+	--semantic-color-text-on-primary-fill: #0a0518;
+	--semantic-color-text-on-secondary-fill: #cfefff;
+	--semantic-color-text-on-secondary-fill-information: #c9f7ff;
+	--semantic-color-text-on-secondary-fill-negative: #ffd6dd;
+	--semantic-color-text-on-secondary-fill-positive: #cdffe9;
+	--semantic-color-text-on-secondary-fill-warning: #ffe9bd;
+	--semantic-color-text-on-inverse-fill: #041018;
+	--semantic-color-text-on-media: #f2fbff;
+	--semantic-color-text-message-sender-1: #35efff;
+	--semantic-color-text-message-sender-2: #ff5fdc;
+	--semantic-color-text-message-sender-3: #4dffb0;
+	--semantic-color-text-message-sender-4: #ffc247;
+	--semantic-color-text-message-sender-5: #b48cff;
+	--semantic-color-text-message-sender-6: #ff8a9c;
+
+	/* Syntax: hot pink keywords, cyan calls, acid green numbers. */
+	--semantic-color-text-code: #d7f4ff;
+	--semantic-color-text-code-comment: #6f8fb5;
+	--semantic-color-text-code-function: #35efff;
+	--semantic-color-text-code-keyword: #ff6be6;
+	--semantic-color-text-code-number: #4dffb0;
+	--semantic-color-text-code-punctuation: #8fa6c9;
+	--semantic-color-text-code-string: #ffd166;
+	--semantic-color-text-code-type: #b48cff;
+	--semantic-color-text-code-variable: #8ef0ff;
+
+	/* The Pi marks, in neon. */
+	--semantic-color-logo-earendil: #e8fbff;
+	--semantic-color-logo-monochrome: #e8fbff;
+	--semantic-color-logo-symbol-1: #35efff;
+	--semantic-color-logo-symbol-2: #ff2bd6;
+	--semantic-color-logo-symbol-3: #ffc247;
+	--semantic-color-logo-symbol-4: #4dffb0;
+	--semantic-color-logo-wordmark: #e8fbff;
+}
+
+/* The canvas behind the glass supplies the backdrop, so the body itself stays see-through. */
+:root[data-cyberpunk] body {
+	background: transparent;
+}
+
+:root[data-cyberpunk] ::selection {
+	background: #ff2bd6;
+	color: #0a0518;
+}
+
+:root[data-cyberpunk] ::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+}
+
+:root[data-cyberpunk] ::-webkit-scrollbar-track {
+	background: rgba(4, 8, 20, 0.5);
+}
+
+:root[data-cyberpunk] ::-webkit-scrollbar-thumb {
+	background: linear-gradient(180deg, #ff2bd6, #35efff);
+	border: 2px solid #04060f;
+}
+
+:root[data-cyberpunk] ::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, #ff57df, #6cf4ff);
+}
+
+/* CRT scanlines and a soft vignette over the whole window: the city seen through a monitor. */
+:root[data-cyberpunk] body::after {
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: 2147483000;
+	pointer-events: none;
+	background:
+		repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.16) 0, rgba(0, 0, 0, 0.16) 1px, transparent 1px, transparent 3px),
+		radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(2, 4, 14, 0.5) 100%);
+	opacity: 0.55;
+	animation: cyber-crt-flicker 6s steps(2, end) infinite;
+}
+
+@keyframes cyber-crt-flicker {
+	0%,
+	100% {
+		opacity: 0.55;
+	}
+	50% {
+		opacity: 0.48;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	:root[data-cyberpunk] body::after {
+		animation: none;
+	}
+}

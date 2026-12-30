@@ -1,0 +1,31 @@
+.backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	overflow: hidden;
+	pointer-events: none;
+	background: #04060f;
+}
+
+.canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+	image-rendering: pixelated;
+}
+
+/* A quiet zone in the middle where the page's text sits: the city stays vivid at the edges and fades back behind
+ * conversations, so session text never fights the skyline. */
+.backdrop::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: radial-gradient(
+		ellipse 68% 84% at 50% 48%,
+		rgba(3, 6, 16, 0.26) 0%,
+		rgba(3, 6, 16, 0.2) 55%,
+		rgba(3, 6, 16, 0.08) 82%,
+		rgba(3, 6, 16, 0) 100%
+	);
+}

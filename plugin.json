@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "olly.cyberpunk",
+	"version": "0.1.0",
+	"title": "Cyberpunk City",
+	"description": "A Blade Runner pixel-art theme for Pi Roam: a living neon city behind every page, with walking people, flying spinners and random events that wake up while agent sessions are working."
+}
